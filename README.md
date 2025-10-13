@@ -116,15 +116,5 @@ This will start the app, and you can view it at [http://localhost:3000](http://l
 
 ---
 
-## **Notes for Reviewers**
-
-* The app uses **Convex** for the backend and **Google Maps API** and **OpenAI API** for additional services.
-* You can find the **Convex** backend setup and all related code in the `convex/` folder.
-
----
-
-### **Thank You for Reviewing!**
-
-This project has taught us a lot about using **Next.js**, **Convex**, and various APIs like **Google Maps** and **OpenAI**. We hope to continue improving **TripFriend** with new features and better performance.
 
 ---
